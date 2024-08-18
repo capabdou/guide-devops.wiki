@@ -110,7 +110,7 @@ Vagrant validate pour s'assurer que la config est bonne
 * Arrêtez la VM puis supprimez la
  
  
-**Lab-8 **: Shell
+**Lab-8 ** : Shell
  
 * Créez un dossier lab-8
 * Déplacez-vous dans ce dossier
