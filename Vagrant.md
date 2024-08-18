@@ -96,7 +96,7 @@ Vagrant validate pour s'assurer que la config est bonne
 * Connectez-vous en ssh sur chacune d'elles
 * Arrêtez les VMs puis supprimez les
  
-**Lab-7:** Webapp Folder
+**Lab-7** : Webapp Folder
 * creez un dossier lab-7
 * Déplacez-vous dans ce dossier
 * Creez un vagrantfile afin de configurer 1 VMs à partir des informations suivantes
