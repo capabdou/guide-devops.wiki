@@ -15,3 +15,7 @@ https://medium.com/tribalscale/net-core-code-quality-with-coverlet-and-sonarqube
 
 **Docker + .NET Core**
 https://medium.com/@thiagoloureiro/code-analysis-with-sonarqube-docker-net-core-aee521ee8931
+
+**Integrate jenkins nginx and sonarqube via docker-compose**
+
+https://medium.com/@dtoka/integrate-jenkins-nginx-sonarqube-via-docker-compose-e6e7c4a4c4f3
