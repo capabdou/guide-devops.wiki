@@ -19,3 +19,7 @@ https://medium.com/@thiagoloureiro/code-analysis-with-sonarqube-docker-net-core-
 **Integrate jenkins nginx and sonarqube via docker-compose**
 
 https://medium.com/@dtoka/integrate-jenkins-nginx-sonarqube-via-docker-compose-e6e7c4a4c4f3
+
+**Optimizing Code Quality and Continuous Integration with Spring Boot 3, Jacoco, SonarQube, and Jenkins**
+
+https://medium.com/devops-dev/optimizing-code-quality-and-continuous-integration-with-spring-boot-3-jacoco-sonarqube-and-e386079a55c5
