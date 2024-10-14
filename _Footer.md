@@ -1,0 +1,1 @@
+https://medium.com/@s.atmaramani/devsecops-tools-for-secure-software-development-1c912addb333
