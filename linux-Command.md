@@ -19,3 +19,8 @@ cd - to quickly jump back to your previous directory.
 touch with a range to create multiple files at once.
 tail -f to follow log files in real-time.
 history 5 to recall and re-execute recent commands.
+
+**doc redhat**
+
+
+https://docs.redhat.com/fr/documentation/red_hat_satellite/5.6/html/reference_guide/chap-reference_guide-troubleshooting#chap-Reference_Guide-Troubleshooting
