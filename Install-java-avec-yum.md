@@ -2,3 +2,6 @@
 ![image](https://github.com/user-attachments/assets/a011b7cf-e067-4fce-9dcb-570167730452)
 
 on desactive les excludes
+
+
+rpm -qa | grep java pour filtrer sur java
