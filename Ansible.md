@@ -15,3 +15,7 @@ https://medium.com/@amareswer/ansible-best-practices-and-examples-72893d8b19be
 https://spacelift.io/blog/ansible-variables
 
 
+**Ansible Playbook Examples - Sample Ansible Playbooks | Devops Junction**
+
+https://www.middlewareinventory.com/blog/ansible-playbook-example/
+
