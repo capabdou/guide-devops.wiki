@@ -1,3 +1,11 @@
+**YAML Tutorial : A Complete Language Guide with Examples**
+
+https://spacelift.io/blog/yaml
+
+**Templating (Jinja2)**
+
+https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_templating.html
+
 **Ansible: A Comprehensive Beginner’s Guide**
 
 https://medium.com/@RitajBiri/ansible-f1fc094ac0ab
