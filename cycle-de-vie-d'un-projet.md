@@ -1,0 +1,1 @@
+https://www.manager-go.com/gestion-de-projet/glossaire/cycle-de-vie-d-un-projet
