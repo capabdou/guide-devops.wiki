@@ -1,4 +1,24 @@
-20 Kubernetes challenges!
+# Qu'est ce que Kubernetes?
+Un Orchestrateur de conteur (concurrent de docker swam)
+placement de charge 
+abstraction de l'infrastructure
+Etat désiré
+# Avantage d'utiliser Kubernetes
+Déploiement rapide
+Absorber rapidement les changements
+Capacité de récupération rapide
+Masquer la complexité de l'infrastructure
+# Les principes de fonctionnement de Kubernetes
+Etat désiré/Configuration déclarative
+Contrôleurs / Boucle de contrôle
+l'API Kubernetes / l'API server
+**Le server d'API de Kubernetes**
+une API RESTful via HTTP utilisatn JSON
+
+Le pod : un ou plusieurs conteneurs. C'est votre application ou service
+
+
+# 20 Kubernetes challenges!
 
 Since January 2024, I have been authoring questions related to Kubernetes. As of last week, I have authored 20!
 
