@@ -1,3 +1,4 @@
+https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 # Qu'est ce que Kubernetes?
 Un Orchestrateur de conteur (concurrent de docker swam)
 placement de charge 
