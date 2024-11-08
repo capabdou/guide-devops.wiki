@@ -12,10 +12,18 @@ Ansible has **modules to manage** host-based firwalls, SELinux setting, and file
 3. Rapid Deployment (provisioning) : With server builds defined by code, the speed to deploy a new server or service goes up.
 Provisionning: Ansible is designed to handle the **entire lifecycle of a server**. From bootstrapping a node to connecting storage to installing and configuring applications, Ansible can manage the whole process.
 
-
 # What are some use cases for server automation in general, and how does Ansible address them?
 
 # How hard is it to implement an Ansible solution?
+
+# Ansible as a Whole
+**Server Automation :** run one task on many servers instead of one at a time
+**Modules :** The backbone of Ansible - the thing actually doing the work
+**Playbooks :** Comparable to Bash scripts but significantly more powerful and customizable
+**Idempotent :** Changes only happen once, regardless of the number of times it's run
+**Ad-Hoc Commands :** Comparable to one-line commands in Bash but more powerful
+**Agentless :** Doesn't require additional software on the target servers
+
 
 
 
