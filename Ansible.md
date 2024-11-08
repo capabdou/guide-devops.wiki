@@ -4,11 +4,13 @@
 
 Why do we need to automate?
 1. Security: consistency of configuration leads to a more secure environment.
+Ansible has **modules to manage** host-based firwalls, SELinux setting, and file and user permissions, in adition to **interacting with external tools **like Splunk (log crrelation software) or Cisco, Fortinet, and Check Point (external firewalls)
 
 2. Compliance : Putting policy into code and then applying that code to your servers allows you to ensure compliance throughout your data center.
+**Consistency in configuration:** the most common use for Ansible is making sure all your servers that are doing the same job ar **configured the same**. Especially with the amount of virtualization and different cloud technologies, keeping up to date throughout your environment van be a challenge. Ansible can **copy and customize configuration files to every server in a group** so they're al configured the same.
 
 3. Rapid Deployment (provisioning) : With server builds defined by code, the speed to deploy a new server or service goes up.
-
+Provisionning: Ansible is designed to handle the **entire lifecycle of a server**. From bootstrapping a node to connecting storage to installing and configuring applications, Ansible can manage the whole process.
 
 
 # What are some use cases for server automation in general, and how does Ansible address them?
