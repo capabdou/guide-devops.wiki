@@ -18,12 +18,22 @@ Provisionning: Ansible is designed to handle the **entire lifecycle of a server*
 
 # Ansible as a Whole
 **Server Automation :** run one task on many servers instead of one at a time
+
 **Modules :** The backbone of Ansible - the thing actually doing the work
+
 **Playbooks :** Comparable to Bash scripts but significantly more powerful and customizable
+
 **Idempotent :** Changes only happen once, regardless of the number of times it's run
+
 **Ad-Hoc Commands :** Comparable to one-line commands in Bash but more powerful
+
 **Agentless :** Doesn't require additional software on the target servers
 
+**_What is Idempotent?_**
+
+An operation is idempotent if the result of performing it once is exactly the same as the result of performing it repeatedly without any intervening actions.
+
+For exemple: When you call the yum module to ensure a package is installed, running it again just verifies it's installed.
 
 
 
