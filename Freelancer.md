@@ -1,3 +1,9 @@
+Question: Je veux batir une réputation d'excellence. Que dois améliorer?
+quelles mes forces?
+Mes faiblesses? 
+
+[Demandez des retours et des recommandations : Demandez des retours aux clients pour comprendre les domaines à améliorer et pour bâtir une réputation d’excellence](https://www.devopsschool.com/blog/how-to-become-a-devops-freelancer/)[1](https://www.devopsschool.com/blog/how-to-become-a-devops-freelancer/). Encouragez les clients satisfaits à fournir des témoignages et à vous recommander à d’autres clients potentiels.
+
 C’est formidable que vous vous lanciez en freelance ! Voici quelques conseils pour mettre en valeur votre profil et décrocher des missions en tant qu’intégrateur DevOps :
 
 1. Créer un Portfolio Solide
