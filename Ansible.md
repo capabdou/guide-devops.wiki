@@ -35,6 +35,7 @@ An operation is idempotent if the result of performing it once is exactly the sa
 
 For exemple: When you call the yum module to ensure a package is installed, running it again just verifies it's installed.
 
+**_Why Is Idempotency Important?_**
 
 
 **YAML Tutorial : A Complete Language Guide with Examples**
