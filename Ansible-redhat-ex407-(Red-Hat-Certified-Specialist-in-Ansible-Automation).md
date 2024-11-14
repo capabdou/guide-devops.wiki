@@ -61,4 +61,37 @@ Overview
 * You can think of an inventory as a list of hosts
 * By default, Ansible uses /etc/ansible/hosts as its inventory, but this is configurable
 * Inventories may be formatted as an INI file or as a yaml file. Note: file formats ar interchangeable
+* Inventory files may simply consist of a list of hostnames but can be musch more robust
+* It is also possible to define groups of hosts, host or group level variables, and groups of groups within the inventory
+* There are a number of variables that may be used within the inventory to control how ansible connects to an interacts with target hosts
+$ vim -R /etc/ansible/hosts
+    [labservers]
+    scoldham2.mylabserver.com
+$ cd ansible
+   vim inv.ini
+scoldham2.mylabserver.com
+
+[httpd]
+
+scoldham3.mylabserver.com
+
+scoldham4.mylabserver.com
+
+[labservers]
+
+scoldham[2:6].mylabserver.com
+
+ansible scoldham2.mylabserver.com -m ping
+
+scoldham2.mylabserver.com | SUCCESS => { "changed": false, "ping":"pong"}
+
+ansible all -m ping
+
+scoldham2.mylabserver.com | SUCCESS => { "changed": false, "ping":"pong"}
+
+ansible -inv.ini httpd -m ping
+
+scoldham3.mylabserver.com | SUCCESS => { "changed": false, "ping":"pong"}
+
+scoldham4.mylabserver.com | SUCCESS => { "changed": false, "ping":"pong"}
 
