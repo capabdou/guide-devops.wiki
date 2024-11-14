@@ -49,7 +49,7 @@ Quotes and When to Use Them
 
 Overview
 * Inventories
-* Modulules
+* Modules
 * Variable
 * Facts
 * Plays
@@ -64,11 +64,17 @@ Overview
 * Inventory files may simply consist of a list of hostnames but can be musch more robust
 * It is also possible to define groups of hosts, host or group level variables, and groups of groups within the inventory
 * There are a number of variables that may be used within the inventory to control how ansible connects to an interacts with target hosts
+
 $ vim -R /etc/ansible/hosts
+
     [labservers]
+
     scoldham2.mylabserver.com
+
 $ cd ansible
+
    vim inv.ini
+
 scoldham2.mylabserver.com
 
 [httpd]
@@ -95,3 +101,29 @@ scoldham3.mylabserver.com | SUCCESS => { "changed": false, "ping":"pong"}
 
 scoldham4.mylabserver.com | SUCCESS => { "changed": false, "ping":"pong"}
 
+## Modules
+
+* Modules are essentially tools for particular tasks
+* Modules can take (and usually do) take parameters
+* They return JSON
+* Can run from the command line or within a playbook
+* There are a significant number of modules for many kinds of work
+* Custom modules can be written
+
+## Variables
+
+* Variable names should be letters, numbers, and underscores
+* Variables should always start with a letter
+* Can be scoped by a group, host, or even in a playbook
+* Typically used for configuration values and various parameters
+* Variables can also be used to store the return value of executed commands
+* Ansible variables may also be dictionaries
+* There are a number of predefiner variable used by ansible
+
+
+## Facts
+
+* Facts provide certain information about a given target fost
+* Facts are discovered by Ansible automatically when it reaches out to a host
+* Fact gathering may be disabled
+* Facts may be cached between playbook executions, but this is not default behavior
