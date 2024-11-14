@@ -1,0 +1,64 @@
+# Preparing for the test
+* Tools for preparation
+* Quizzes
+* Flash Cards
+* Study Guide
+* Learning Activites
+* Interactive Diagram
+
+# A Brief Word on YAML
+
+What is YAML and Why Does it Matter?
+
+* YAML is a markup language used for formatting data
+* YAML is generally considered easier for humans to read
+* Ansible Playbooks use YAML syntax
+
+Basic YAML Syntax
+
+* YAML is composed of key-value pairs, lists, and dictionaries
+* Files items are designated with a single hyphen and a space
+* Each list item should have the same indentation
+* Dictionaries are designated with a colon and a space followed by indented key-value pairs
+
+Multiple Line Values
+
+* It is frequently useful when working on Ansible playbooks to format input with line breaks
+* YAML has a means of letting us do this
+* The pipe and riht angle bracket (| ans >) may be used to allow for line breaks within YAML
+* Pipe will take each line break as part of the input in the data that follows it
+* The right-angle bracket will ignire line breaks in the data that follows it
+* A typical use case is breaking up parameters for readability
+
+Quotes and When to Use Them
+
+* YAM has a relatively small set of special characters: [] {} : > |
+* You must use double quotes to espace a special character
+* Technically, you only need to escape a colon if it is followed by a space
+* You will frequently need to escape curly braces {} as they are special to both YAML and Ansible:
+
+> Ansible variables are formatted "{{variable_name}}"- the double quotes are required.
+
+> This will be discussed more when we go overvariables in Ansible
+
+* Boolean values auto-convert in YAML
+* If you want a literal "YES", you must use quotes
+* Floating Point Numbers are taken as numeric unless quoted
+
+# Understanding core components of Ansible
+
+Overview
+* Inventories
+* Modulules
+* Variable
+* Facts
+* Plays
+* Playbooks
+* Configuration Files
+
+## Inventories
+* Inventories are how Ansible can locate and run against multiple systems
+* You can think of an inventory as a list of hosts
+* By default, Ansible uses /etc/ansible/hosts as its inventory, but this is configurable
+* Inventories may be formatted as an INI file or as a yaml file. Note: file formats ar interchangeable
+
