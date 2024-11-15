@@ -123,7 +123,11 @@ scoldham4.mylabserver.com | SUCCESS => { "changed": false, "ping":"pong"}
 
 ## Facts
 
-* Facts provide certain information about a given target fost
+* Facts provide certain information about a given target host
 * Facts are discovered by Ansible automatically when it reaches out to a host
 * Fact gathering may be disabled
 * Facts may be cached between playbook executions, but this is not default behavior
+
+## Plays and Playbooks
+
+* The goal of a play is to map a group of hosts to some well-defined roles
