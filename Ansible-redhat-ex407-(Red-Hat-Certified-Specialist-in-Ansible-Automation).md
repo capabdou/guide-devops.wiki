@@ -151,5 +151,19 @@ scoldham4.mylabserver.com | SUCCESS => { "changed": false, "ping":"pong"}
   * forks
   * inventory
 
+# Ad-Hoc Ansible Commands
+
+overview
+
+* What is an ad-hoc command in Ansible?
+* Use cases for ad-hoc commands
+* Ad-hoc vs Playbook
+* Ansible command syntax
+* Common modules
+
+## What is an ad-hoc command in Ansible?
+* You can run ansible either ad-hoc or as a playbook
+* Both methods have the same capabilities
+* Ad-hoc commands are effectively one-liners
 
 
