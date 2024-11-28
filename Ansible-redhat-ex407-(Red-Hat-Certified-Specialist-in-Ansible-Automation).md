@@ -166,4 +166,32 @@ overview
 * Both methods have the same capabilities
 * Ad-hoc commands are effectively one-liners
 
+## Use cases for Ad-hoc
+* Operational commands
+  * Checking log contents
+  * Daemon control
+  * Process management
+
+* Informational commands
+  * check installed software
+  * check system properties
+  * Gather system performance information (CPU, disk space, memory use)
+
+* research
+  * work with unfamiliar modules on test systems
+
+
+##  Ad-hoc vs Playbook
+
+![image](https://github.com/user-attachments/assets/012f0237-5d57-43b4-98ae-8dbefc9238b5)
+
+![image](https://github.com/user-attachments/assets/527972a8-07e9-4f88-83db-17c9111509e3)
+
+
+![image](https://github.com/user-attachments/assets/7063edf8-5922-4b7a-9259-da215b53b414)
+
+
+![image](https://github.com/user-attachments/assets/dfb3b576-368e-4d18-9d7f-97776a32b898)
+
+![image](https://github.com/user-attachments/assets/7743fb06-1d67-4ce6-b3c3-496c8a12eed4)
 
