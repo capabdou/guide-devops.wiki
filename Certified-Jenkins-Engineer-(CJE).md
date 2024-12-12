@@ -73,4 +73,52 @@ Artifacts are maintained in a repository. This can be on the Jenkins master or i
 Repositories hold items that need to be retrieved. These items can include source code artifacts and configuration files.
 
 
+## Build Tools
+
+This are the software that actually performs the build portion of the pipeline.
+
+Build tools can include Maven, Ant, and shell scripting.
+
+Configuration varies by build tool, but the processes are similar:
+1. Start Jenkins and install required plugins.
+2. Perform global configuration steps.
+3. Create a Job / Pipeline that utilizes the build tool
+3. Update the tools configuration files: POM, XML, .config etc.
+
+
+# Source Control
+
+## Source Code Manger (SCM)
+
+A Source Code Manager (SCM) is software that is used to tract changes in code.
+
+Changes in code, revisions, are timestamped and include the identity of the person that made the change.
+
+Changes can be tracked or rolled back as needed. Version of the code can be compared, stored, and merged with other versions.
+
+Some examples are Git, Subversion, Mercurial, and Perforce.
+
+Cloud based SCM's such as Git-Hub or Gitlab can be leveraged as offsite repositories for code.
+
+Jenkins changelogs are used for tracking changes in builds.
+
+## Hangling Code from Source Control
+
+![image](https://github.com/user-attachments/assets/312b25ba-5be1-47d2-b7fd-b32680eb1be8)
+
+![image](https://github.com/user-attachments/assets/91e44f9d-4e90-4b7e-9431-b5c4b84e760a)
+
+![image](https://github.com/user-attachments/assets/31f6d2c3-fa51-4148-bf42-5ac2527ccaa9)
+
+## Checking in Code to Source Control
+
+Checking in code is the process of pushing changes to a repository.
+
+Checking in code is the same as a code commit.
+
+As part of the CI methodology, code should be checked in often.
+
+All code commits should have a descriptive message that indicates what changes the commit includes.
+
+
 
