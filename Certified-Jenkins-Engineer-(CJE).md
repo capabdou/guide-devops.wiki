@@ -121,4 +121,48 @@ As part of the CI methodology, code should be checked in often.
 All code commits should have a descriptive message that indicates what changes the commit includes.
 
 
+# Testing and notifications
+
+## Testing
+
+Testing is a process of checking code to ensure that it is working as designed, or that is output is what is expected.
+
+### Types of Tests
+
+#### Unit Test
+
+In this type of test individual components (classes, mothods, modules) are tested to ensure that outputs are as expected.
+
+#### Smoke Test
+
+More generalized than a unit test, this type of test checks the main functionality of the software to ensure that it is stable enough for further testing:
+
+Does it load?
+
+Does it crash when the save button is clicked?
+
+Do the menus work?
+
+#### Verification / Functional Test
+
+Verification testing seeks to answer the question "**Did we satisfy the build requirements?**"
+
+Automated Verification testing is used to streamline this process.
+
+Functional testing checks a specific function of the software. This seeks to answer "**Does this feature work**," or "**can a user do this?**"
+
+#### Acceptance Test
+
+This is the handoff test of the sofware to the client. It is normally done by the client to ensure that the software meets their expectations.
+
+## Notifications
+
+Notifications are critical to an automated process; they give you active feedback to the status of processes within the project.
+
+If a build fails, or if you need to manually approve a deployment, you can configure a notication to be sent.
+
+Types of notifications include E-mail, SMS, and several types of instant messaging that are configurable via plugins.
+
+
+
 
